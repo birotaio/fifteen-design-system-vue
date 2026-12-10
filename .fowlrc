@@ -1,4 +1,7 @@
 {
   "devBranch": "master",
-  "mainBranch": "master"
+  "mainBranch": "master",
+  "repoFlavor": "web",
+  "jiraTicketMode": "open-sprint",
+  "reviewTeam": "birotaio/web"
 }

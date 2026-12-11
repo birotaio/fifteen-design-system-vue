@@ -108,10 +108,11 @@
   "devDependencies": {
     "@commitlint/cli": "^19.5.0",
     "@commitlint/config-conventional": "^19.5.0",
-    "@fifteen/shared-lib": "^0.18.1",
+    "@fifteen/shared-lib": "^0.18.15",
     "@fifteen/tooling": "^0.8.0",
     "@fifteen/vue3-popper": "^1.4.2-fifteen.3",
     "@prettier/plugin-pug": "^3.1.0",
+    "@storybook/addon-docs": "^10.2.12",
     "@storybook/addon-links": "^10.2.12",
     "@storybook/vue3": "^10.2.12",
     "@storybook/vue3-vite": "^10.2.12",
@@ -151,8 +152,7 @@
     "vite-svg-loader": "^5.1.0",
     "vitest": "^2.1.1",
     "vue-tsc": "^2.1.6",
-    "zx": "^8.1.8",
-    "@storybook/addon-docs": "^10.2.12"
+    "zx": "^8.1.8"
   },
   "dependencies": {
     "@vee-validate/rules": "^4.13.2",

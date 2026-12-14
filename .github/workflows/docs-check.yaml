@@ -1,0 +1,50 @@
+name: Docs check
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'AGENTS.md'
+      - 'package.json'
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  docs:
+    name: docs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history: the staleness check reads the git log of `applies_to` paths
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Checks (errors block, warnings do not)
+        id: check
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        run: node scripts/check-docs.mjs --report report.md
+
+      # One sticky comment per PR, updated on every push, removed once there is nothing to report
+      - name: PR comment
+        if: github.event_name == 'pull_request' && hashFiles('report.md') != ''
+        uses: marocchino/sticky-pull-request-comment@v2.9.0
+        with:
+          header: docs-check
+          path: report.md
+
+      - name: Remove PR comment
+        if: github.event_name == 'pull_request' && hashFiles('report.md') == ''
+        uses: marocchino/sticky-pull-request-comment@v2.9.0
+        with:
+          header: docs-check
+          delete: true
+
+      - name: Fail on errors
+        if: github.event_name == 'pull_request' && steps.check.outcome == 'failure'
+        run: exit 1

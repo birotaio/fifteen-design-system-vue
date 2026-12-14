@@ -1,10 +1,13 @@
 ---
+type: ADR
 title: Pug templates and Stylus styles
-type: adr
-status: active
+description: Pug templates and Stylus styles
+status: stable
 owner: web
-last_reviewed: 2026-12-14
-decision_date: 2022-05-31
+verified:
+  by: human:arhubi
+  at: 2026-12-14T00:00:00Z
+decision_date: 2022-05-31T00:00:00Z
 ---
 
 # 0002. Pug templates and Stylus styles

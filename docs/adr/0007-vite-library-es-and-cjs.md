@@ -1,10 +1,13 @@
 ---
+type: ADR
 title: Vite library build with preserved modules, ES and CJS output
-type: adr
-status: active
+description: Vite library build with preserved modules, ES and CJS output
+status: stable
 owner: web
-last_reviewed: 2026-12-10
-decision_date: 2022-06-25
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+decision_date: 2022-06-25T00:00:00Z
 ---
 
 # 0007. Vite library build with preserved modules, ES and CJS output

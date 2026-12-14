@@ -1,8 +1,11 @@
 ---
+type: Design System
 title: Colors, typography and elevations
-type: design-system
+description: Where colors, typography and elevation tokens live and how to use them
 owner: web
-last_reviewed: 2026-12-10
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
 ---
 
 # Colors, typography and elevations

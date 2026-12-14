@@ -1,11 +1,14 @@
 ---
+type: Guide
 title: Stylus helpers
-type: guide
+description: How to import and use the Stylus helpers in components
 owner: web
-last_reviewed: 2026-12-10
-applies_to:
-  - src/styles/utils
-  - src/styles/components.styl
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+sources:
+  - resource: ../../src/styles/utils
+  - resource: ../../src/styles/components.styl
 ---
 
 # Stylus helpers

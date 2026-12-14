@@ -1,10 +1,13 @@
 ---
+type: ADR
 title: Storybook as the component catalog and test bed
-type: adr
-status: active
+description: Storybook as the component catalog and test bed
+status: stable
 owner: web
-last_reviewed: 2026-12-10
-decision_date: 2022-06-01
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+decision_date: 2022-06-01T00:00:00Z
 ---
 
 # 0003. Storybook as the component catalog and test bed

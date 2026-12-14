@@ -1,12 +1,15 @@
 ---
+type: Guide
 title: Add a component
-type: guide
+description: How to add a component to the library
 owner: web
-last_reviewed: 2026-12-10
-applies_to:
-  - src/components
-  - src/index.ts
-  - stories
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+sources:
+  - resource: ../../src/components
+  - resource: ../../src/index.ts
+  - resource: ../../stories
 ---
 
 # Add a component

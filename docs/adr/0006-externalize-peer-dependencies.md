@@ -1,10 +1,13 @@
 ---
+type: ADR
 title: Externalize Vue, VueUse and vee-validate from the bundle
-type: adr
-status: active
+description: Externalize Vue, VueUse and vee-validate from the bundle
+status: stable
 owner: web
-last_reviewed: 2026-12-10
-decision_date: 2022-06-22
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+decision_date: 2022-06-22T00:00:00Z
 ---
 
 # 0006. Externalize Vue, VueUse and vee-validate from the bundle

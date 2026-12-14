@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # Full history: the staleness check reads the git log of `applies_to` paths
+          # Full history: the staleness check reads the git log of the `sources` paths
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:

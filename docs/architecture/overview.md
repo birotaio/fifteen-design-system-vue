@@ -1,14 +1,17 @@
 ---
+type: Architecture
 title: Library architecture
-type: architecture
+description: Structure of the Vue 3 design system library (components, styles, build, entry points)
 owner: web
-last_reviewed: 2026-12-10
-applies_to:
-  - src/index.ts
-  - src/components
-  - src/styles
-  - scripts
-  - vite.config.ts
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+sources:
+  - resource: ../../src/index.ts
+  - resource: ../../src/components
+  - resource: ../../src/styles
+  - resource: ../../scripts
+  - resource: ../../vite.config.ts
 ---
 
 # Library architecture

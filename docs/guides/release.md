@@ -1,11 +1,14 @@
 ---
+type: Guide
 title: Release the package
-type: guide
+description: How to release the package
 owner: web
-last_reviewed: 2026-12-10
-applies_to:
-  - package.json
-  - changelog.config.ts
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+sources:
+  - resource: ../../package.json
+  - resource: ../../changelog.config.ts
 ---
 
 # Release the package

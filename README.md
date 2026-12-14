@@ -20,6 +20,6 @@ pnpm dev
 
 Storybook starts on port 3003. Every component needs its story in `stories/`.
 
-- Documentation index: [docs/README.md](docs/README.md)
+- Documentation index: [docs/index.md](docs/index.md)
 - Release: [docs/guides/release.md](docs/guides/release.md)
 - Agent instructions: [AGENTS.md](AGENTS.md)

@@ -1,8 +1,11 @@
 ---
+type: Convention
 title: TypeScript conventions
-type: convention
+description: Shared TypeScript code conventions that no linter or formatter enforces
 owner: web
-last_reviewed: 2026-12-03
+verified:
+  by: process:fowl
+  at: 2026-12-03T00:00:00Z
 managed-by: fowl
 ---
 

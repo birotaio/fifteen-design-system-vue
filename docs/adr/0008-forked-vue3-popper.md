@@ -1,10 +1,13 @@
 ---
+type: ADR
 title: Use and bundle a Fifteen fork of vue3-popper
-type: adr
-status: active
+description: Use and bundle a Fifteen fork of vue3-popper
+status: stable
 owner: web
-last_reviewed: 2026-12-14
-decision_date: 2022-12-27
+verified:
+  by: human:arhubi
+  at: 2026-12-14T00:00:00Z
+decision_date: 2022-12-27T00:00:00Z
 ---
 
 # 0008. Use and bundle a Fifteen fork of vue3-popper

@@ -1,10 +1,13 @@
 ---
+type: ADR
 title: Single package with several entry points
-type: adr
-status: active
+description: Single package with several entry points
+status: stable
 owner: web
-last_reviewed: 2026-12-10
-decision_date: 2023-09-01
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+decision_date: 2023-09-01T00:00:00Z
 ---
 
 # 0009. Single package with several entry points

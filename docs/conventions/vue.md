@@ -1,8 +1,11 @@
 ---
+type: Convention
 title: Vue conventions
-type: convention
+description: Shared Vue code conventions that no linter or formatter enforces
 owner: web
-last_reviewed: 2026-12-07
+verified:
+  by: process:fowl
+  at: 2026-12-07T00:00:00Z
 managed-by: fowl
 ---
 

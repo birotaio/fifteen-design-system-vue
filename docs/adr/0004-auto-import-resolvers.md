@@ -1,10 +1,13 @@
 ---
+type: ADR
 title: Ship unplugin auto-import resolvers to consumers
-type: adr
-status: active
+description: Ship unplugin auto-import resolvers to consumers
+status: stable
 owner: web
-last_reviewed: 2026-12-10
-decision_date: 2022-06-03
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+decision_date: 2022-06-03T00:00:00Z
 ---
 
 # 0004. Ship unplugin auto-import resolvers to consumers

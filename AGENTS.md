@@ -26,11 +26,11 @@ Vue 3 + TypeScript component library published as `@fifteen/design-system-vue`. 
 
 - `vue3-popper` is bundled in the lib, unlike the other dependencies.
 - Colors, elevations, fonts and breakpoints exist both as TS constants (`src/constants/`) and as Stylus settings (`src/styles/settings/`): keep both in sync.
-- Ignore ADRs whose status is superseded or deprecated; only active ADRs apply.
+- Ignore ADRs whose status is deprecated; only stable ADRs apply.
 
 ## Where to find the rest
 
-- Docs index: `docs/README.md`.
-- Before a recurring change (add a field, a filter, a section…), read docs/README.md and follow the matching guide in docs/guides/; if none matches, say so.
+- Docs index: `docs/index.md`.
+- Before a recurring change (add a field, a filter, a section…), read docs/index.md and follow the matching guide in docs/guides/; if none matches, say so.
 - Design rules (colors, elevations, typography, accessibility): `docs/design-system/`.
 - How the library is structured and built: `docs/architecture/`.

@@ -1,13 +1,16 @@
 ---
+type: Guide
 title: Use the library in an app
-type: guide
+description: How to install and use the library in an app
 owner: web
-last_reviewed: 2026-12-10
-applies_to:
-  - src/index.ts
-  - src/createFds.ts
-  - src/resolvers
-  - src/rules
+verified:
+  by: human:arhubi
+  at: 2026-12-10T00:00:00Z
+sources:
+  - resource: ../../src/index.ts
+  - resource: ../../src/createFds.ts
+  - resource: ../../src/resolvers
+  - resource: ../../src/rules
 ---
 
 # Use the library in an app

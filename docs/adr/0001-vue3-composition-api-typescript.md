@@ -1,10 +1,13 @@
 ---
+type: ADR
 title: Vue 3 Composition API and TypeScript design system for the corporate website
-type: adr
-status: active
+description: Vue 3 Composition API and TypeScript design system for the corporate website
+status: stable
 owner: web
-last_reviewed: 2026-12-14
-decision_date: 2022-05-31
+verified:
+  by: human:arhubi
+  at: 2026-12-14T00:00:00Z
+decision_date: 2022-05-31T00:00:00Z
 ---
 
 # 0001. Vue 3 Composition API and TypeScript design system for the corporate website

@@ -1,7 +1,8 @@
 ---
+type: ADR
 title: Short decision title
-type: adr
-status: active
+description: Short decision title
+status: stable
 owner: web
 last_reviewed: YYYY-MM-DD
 decision_date: YYYY-MM-DD

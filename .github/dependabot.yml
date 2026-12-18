@@ -10,7 +10,7 @@ updates:
     registries:
       - 'npm-registry'
     schedule:
-      interval: 'monthly'
+      interval: 'quarterly'
     reviewers:
       - 'birotaio/web'
     groups:
